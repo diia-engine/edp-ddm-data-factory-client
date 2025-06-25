@@ -155,7 +155,7 @@ public class DataFactoryErrorDecoder implements ErrorDecoder {
   private SystemErrorDto convertResponseWithStringBody(byte[] bodyBytes, String statusName) {
     return SystemErrorDto.builder()
         .code(statusName)
-        .localizedMessage(new String(bodyBytes, StandardCharsets.UTF_8))
+        .message(new String(bodyBytes, StandardCharsets.UTF_8))
         .build();
   }
 }
